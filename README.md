@@ -4,6 +4,9 @@ A Perl module for the [Exim](https://www.exim.org/) mailer that checks email
 attachments for blocked filenames.  Common executable, macro-enabled and
 archive file formats are identified.
 
+The list of blocked filename extensions is built from information published by
+Microsoft and Wikipedia.
+
     acl_check_mime:
 
       warn
