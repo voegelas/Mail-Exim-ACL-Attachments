@@ -314,7 +314,8 @@ version 1.007
       set acl_m_blocked = yes
 
     warn
-      condition = ${if match{${lc:$mime_filename}}{\N\. *(jar|zip)$\N}}
+      condition = ${if and{{def:mime_filename} \
+        {match{${lc:$mime_filename}}{\N\. *(jar|zip)$\N}}}}
       decode = default
       condition = ${if eq{${perl{check_zip}{$mime_decoded_filename}}} \
                          {blocked}}
@@ -329,7 +330,7 @@ filenames.  Common executable, macro-enabled and archive file formats are
 identified.
 
 The list of blocked filename extensions is built from information published by
-Microsoft and Wikipedia.
+Microsoft, Wikipedia and 7-Zip.
 
 =head1 SUBROUTINES/METHODS
 
