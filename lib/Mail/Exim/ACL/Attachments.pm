@@ -224,6 +224,7 @@ our %ARCHIVES = (
     xz       => 'XZ File',
     z        => 'gzip File',
     zip      => 'Zip Archive',
+    zst      => 'ZSTD File',
 );
 
 our %BLOCKLIST = (%MACRO_ENABLED, %BLOCKED_BY_OUTLOOK, %ARCHIVES);
